@@ -1,3 +1,3 @@
-` Name                 Student ID        Role`
-`1. Jee Ke Xin               101211557        Leader`
-`2. Edina Phang Sze An       101211748        Member`
+Name<__________________>Student ID<__________>Role<
+Jee Ke Xin_____________101211557____________>Leader<
+Edina Phang Sze An_____101211748____________>Member<
